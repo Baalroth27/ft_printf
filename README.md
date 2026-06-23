@@ -183,8 +183,6 @@ Classic references used while working on this project:
   behaviour and return value.
 - **`man 3 stdarg`** — documentation of `va_list`, `va_start`, `va_arg` and
   `va_end`, the core of any variadic function.
-- *The C Programming Language* (Kernighan & Ritchie) — sections on variadic
-  functions and the standard I/O library.
 - [cppreference — `printf`](https://en.cppreference.com/w/c/io/fprintf) — format
   specifier reference.
 - [cppreference — Variadic functions](https://en.cppreference.com/w/c/variadic)
